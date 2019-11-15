@@ -2,10 +2,10 @@
 
 * Download `neuron.deb` from https://www.neuron.yale.edu/neuron/download
 
-* In console:
-  * `dpkg -i neuron.deb`
-  * `nrnpyenv.sh`
-  * add to ~/.bashrc: `PYTHONPATH=$PYTHONPATH:/usr/local/nrn/lib/python/`
+
+* `dpkg -i neuron.deb`
+* `nrnpyenv.sh`
+* add to ~/.bashrc: `PYTHONPATH=$PYTHONPATH:/usr/local/nrn/lib/python/`
 
 * Test NEURON Python in console:
   * `python`
@@ -18,13 +18,13 @@
 * `sudo unzip jNeuroML.zip -d /usr/local`
 * `sudo ln -s /usr/local/jNeuroMLJar/jnml /usr/local/bin/jnml`
 * add to ~/.bashrc `JNML_HOME=/usr/local/jNeuroMLJar`
+* `sudo apt-get install python-lxml`
+* `pip install pyneuroml`
 
 # NetPyNE
 
-
-* In console:
-  * `sudo apt-get install python-lxml`
-  * `pip install pyneuroml`
-  * `pip install netpyne`
-  * `pip install netpyne-ui`
+* `sudo apt-get install python-lxml`
+* `pip install pyneuroml`
+* `pip install netpyne`
+* `pip install netpyne-ui`
 
