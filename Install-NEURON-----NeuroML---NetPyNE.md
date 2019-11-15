@@ -1,7 +1,7 @@
 # Anaconda
-Create new env called neuron with Python 3.6 and anaconda packages
+Since some libs may have conflicting version with NetPyNE it's better to create a new env called neuron with Python 3.6
 
-* `conda create --name neuron python=3.6 anaconda`
+* `conda create --name neuron python=3.6`
 * `conda activate neuron`
 
 # NeuroML
@@ -29,8 +29,15 @@ Install NEURON
 # NetPyNE
 Install NetPyNE
 
-* `sudo apt-get install python-lxml`
-* `pip install pyneuroml`
 * `pip install netpyne`
+
+If you want NetPyNE UI:
+* Uninstall incompatible packages
+  * `pip uninstall spyder`
+  * `pip uninstall jupyterlab-server`
+  * `pip uninstall flask`
+  * `pip uninstall astroid`
+  * `pip uninstall jupyterlab`
+
 * `pip install netpyne-ui`
 
