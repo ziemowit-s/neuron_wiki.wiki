@@ -5,7 +5,7 @@
 * In console:
   * `dpkg -i neuron.deb`
   * `nrnpyenv.sh`
-  * add to ~/.bashrc `PYTHONPATH=$PYTHONPATH:/usr/local/nrn/lib/python/neuron/`
+  * add to ~/.bashrc: `PYTHONPATH=$PYTHONPATH:/usr/local/nrn/lib/python/`
 
 * Test NEURON Python in console:
   * `python`
