@@ -30,14 +30,5 @@ Install NEURON
 Install NetPyNE
 
 * `pip install netpyne`
-
-If you want NetPyNE UI:
-* Uninstall incompatible packages
-  * `pip uninstall spyder`
-  * `pip uninstall jupyterlab-server`
-  * `pip uninstall flask`
-  * `pip uninstall astroid`
-  * `pip uninstall jupyterlab`
-
 * `pip install netpyne-ui`
 
