@@ -1,4 +1,4 @@
-#NEURON
+# NEURON
 
 * Download `neuron.deb` from https://www.neuron.yale.edu/neuron/download
 
