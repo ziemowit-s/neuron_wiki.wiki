@@ -1,3 +1,8 @@
+# Anaconda
+* Create new env with Python 3.6 and anaconda packages: 
+  * `conda create --name neuron python=3.6 anaconda`
+  * `conda activate neuron`
+
 # NEURON
 
 * Download `neuron.deb` from https://www.neuron.yale.edu/neuron/download
