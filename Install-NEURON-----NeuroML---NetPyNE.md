@@ -17,7 +17,7 @@
 * go to https://github.com/NeuroML/jNeuroML/releases and download jNeuroML.zip
 * `sudo unzip jNeuroML.zip -d /usr/local`
 * `sudo ln -s /usr/local/jNeuroMLJar/jnml /usr/local/bin/jnml`
-* add to ~/.bashrc `export JNML_HOME="/usr/local/jNeuroMLJar"`
+* add to ~/.bashrc `JNML_HOME=/usr/local/jNeuroMLJar`
 
 # NetPyNE
 
